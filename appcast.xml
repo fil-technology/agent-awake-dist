@@ -6,12 +6,15 @@
     <description>AwakeMate automatic update feed</description>
     <language>en</language>
     <item>
-      <title>0.1.57</title>
-      <description><![CDATA[<h3>What's new in 0.1.57</h3><ul><li>New Quiet mode in Options: one switch mutes the resume chime and holds back AwakeMate&apos;s notifications.</li>
-<li>Fixed: turning AwakeMate off - with the master switch or Sleep now - no longer plays the chime or posts a notification. That cue now fires only when your work actually finishes and the Mac is free to sleep on its own.</li></ul>]]></description>
-      <pubDate>Fri, 02 Oct 2026 05:40:23 +0000</pubDate>
+      <title>0.1.58</title>
+      <description><![CDATA[<h3>What's new in 0.1.58</h3><ul><li>Licensing moved to a new, more secure engine: your license is now kept in your Mac&apos;s Keychain instead of app preferences. Existing licenses carry over automatically - nothing to re-enter.</li>
+<li>New purchases now go through Dodo Payments. Licenses bought before keep working exactly as they did.</li>
+<li>&quot;Manage purchase&quot; now opens the right store for your license.</li>
+<li>If your Mac&apos;s keychain is still locked right after login, AwakeMate now says the license is temporarily unavailable and retries on its own, instead of treating you as unlicensed.</li>
+<li>License keys are accepted exactly as pasted (upper or lower case).</li></ul>]]></description>
+      <pubDate>Wed, 23 Dec 2026 11:44:25 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/fil-technology/agent-awake-dist/releases/download/v0.1.57/AwakeMate-0.1.57.dmg" sparkle:version="157" sparkle:shortVersionString="0.1.57" type="application/octet-stream" sparkle:edSignature="DdmifhYGnYGf6fvW/8btjEA6/Uc/Ax/qquerd63qnJdm+nrZvUec4iqlKzGD+hgNVielykZjD6az9zIZ1BMACA==" length="7721734" />
+      <enclosure url="https://github.com/fil-technology/agent-awake-dist/releases/download/v0.1.58/AwakeMate-0.1.58.dmg" sparkle:version="158" sparkle:shortVersionString="0.1.58" type="application/octet-stream" sparkle:edSignature="1fOAUDg4RO5rD+kBxz5/pjV6s96u59vBwDD5jz+XbwAIxirzyrQS7lx/PEklIjo1jLLpoKsYbNjUoS4GnAD+CQ==" length="8496991" />
     </item>
   </channel>
 </rss>
